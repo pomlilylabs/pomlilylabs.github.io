@@ -40,7 +40,7 @@ Pomegranate × Lily Labs is a full-service digital studio led by founder Musa T.
 ## Contact
 
 - **Upwork:** Hire us through our Upwork profile for contracted engagements.
-- **Email:** pomlilylabs@gmail.com
+- **Email:** musa@pomlilylabs.com
 - **Site:** https://pomlilylabs.github.io/
 
 ---
